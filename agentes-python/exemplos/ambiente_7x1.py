@@ -13,6 +13,8 @@ class ModeloAmbiente7x1(ModeloPDM):
     Modelo do ambiente 7x1. O agente desloca-se uma posição para a esquerda ('<') ou para a direita ('>').
 
     As transições são determinísticas e definidas em tabelas, indexadas por (estado, ação, estado sucessor).
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

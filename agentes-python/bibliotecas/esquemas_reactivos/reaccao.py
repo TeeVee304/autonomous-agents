@@ -4,6 +4,8 @@ class Reaccao(Comportamento):
     """
     Classe que representa uma reação.
     Uma reação define de forma modular as associações entre estímulos (derivados da percepção) e respostas (geradoras de acção).
+
+    @author: Bruno Pereira
     """
     def __init__(self, estimulo, resposta):
         """

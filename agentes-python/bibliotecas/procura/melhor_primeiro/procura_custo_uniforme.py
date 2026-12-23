@@ -7,6 +7,8 @@ class ProcuraCustoUnif(ProcuraMelhorPrim):
 
     Este algoritmo é uma especialização da procura melhor-primeiro (@see ProcuraMelhorPrim), em que a função de avaliação
     utilizada equivale ao custo acumulado desde o nó inicial até ao nó 'n' (@see AvaliadorCustoUnif).
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         super().__init__(AvaliadorCustoUnif())

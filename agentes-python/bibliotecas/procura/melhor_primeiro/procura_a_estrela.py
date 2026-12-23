@@ -14,6 +14,8 @@ class ProcuraAA(ProcuraInformada):
 
     A procura A* combina a procura sôfrega (@see ProcuraSof) com a de custo uniforme (@see ProcuraCustoUnif). 
     É ótima, porque encontra a solução de menor custo, e completa, porque encontra uma solução sempre que ela exista.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         super().__init__(AvaliadorAA())

@@ -1,6 +1,8 @@
 class ControloReact():
     """
     Classe que representa o controlo reativo. Delega o processamento das perceções num comportamento.
+
+    @author: Bruno Pereira
     """
     def __init__(self, comportamento):
         """

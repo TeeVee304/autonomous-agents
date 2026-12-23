@@ -11,6 +11,8 @@ class ExplorarMem(Comportamento):
 
     A memória é limitada a um número máximo de situações armazenadas (posição + direção). 
     Se a situação atual ainda não tiver sido visitada, o agente avança. Caso contrário, não gera nenhuma ação (None).
+
+    @author: Bruno Pereira
     """
     def __init__(self, dim_max_mem = 100):
         """

@@ -11,6 +11,8 @@ class ProcuraInformada(ProcuraMelhorPrim, ABC):
 
     A procura não informada explora exaustivamente o espaço de estados. Aqui a exploração é selectiva, orientada pela
     função heurística 'h(n)' recebida em 'procurar()' (@see Heuristica).
+
+    @author: Bruno Pereira
     """
     def procurar(self, problema, heuristica):
         """

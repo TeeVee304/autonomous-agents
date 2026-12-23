@@ -3,6 +3,8 @@ class Resposta:
     Classe que representa uma resposta a um estímulo detectado.
     
     Uma resposta define uma ação a ser tomada com base num estímulo e sua intensidade.
+
+    @author: Bruno Pereira
     """
     def __init__(self, accao = None):
         """

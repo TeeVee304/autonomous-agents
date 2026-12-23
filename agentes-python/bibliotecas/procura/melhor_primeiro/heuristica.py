@@ -7,6 +7,8 @@ class Heuristica(ABC):
     Uma função heurística 'h(n)' representa uma estimativa do custo do percurso desde o nó 'n' até ao nó de objectivo,
     podendo não corresponder ao valor real. Reflecte conhecimento acerca do domínio do problema, orientando o mecanismo 
     de procura (@see ProcuraInformada). 
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def h(self, estado):

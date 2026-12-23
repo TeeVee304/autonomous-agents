@@ -8,6 +8,8 @@ class FronteiraLIFO(Fronteira):
     resultando numa exploração em profundidade (Depth-First Search). 
     
     Deste modo, são explorados primeiro os nós mais recentes.
+
+    @author: Bruno Pereira
     """
     def inserir(self, no):
         """

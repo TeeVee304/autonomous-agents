@@ -10,6 +10,8 @@ class ProcuraProfundidade(MecanismoProcura):
 
     Esta estratégia pode encontrar soluções rapidamente, mas não garante que a primeira solução encontrada seja a mais curta, 
     nem que seja encontrada uma solução.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         super().__init__(FronteiraLIFO())

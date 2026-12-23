@@ -10,6 +10,8 @@ class ProcuraProfIter(ProcuraProfLim):
     Começa com um limite de profundidade de 0 e incrementa-o até que uma solução seja encontrada ou 
     que o limite máximo seja atingido. A procura em profundidade iterativa combina os benefícios da procura em largura
     (encontra a solução mais superficial) com a eficiência de memória da procura em profundidade.
+
+    @author: Bruno Pereira
     """
     def __init__(self, prof_max_inicial = 5):
         """

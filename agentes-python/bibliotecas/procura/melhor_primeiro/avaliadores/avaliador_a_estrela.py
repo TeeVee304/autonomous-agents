@@ -10,6 +10,7 @@ class AvaliadorAA(AvaliadorHeur):
 
     @see AvaliadorCustoUnif
     @see AvaliadorHeur
+    @author: Bruno Pereira
     """
     def prioridade(self, no):
         """

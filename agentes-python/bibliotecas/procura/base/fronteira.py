@@ -7,6 +7,8 @@ class Fronteira(ABC):
     Estes nós representam os estados que ainda não foram explorados.
 
     No modelo de árvore de procura (@see MecanismoProcura), a fronteira é constituída pelas "folhas" da árvore.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

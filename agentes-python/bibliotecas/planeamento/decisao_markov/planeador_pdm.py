@@ -9,6 +9,8 @@ class PlaneadorPDM(Planeador):
 
     Ao contrário de PlaneadorPEE, considera todos os objetivos em simultâneo. A política obtida indica 
     a ação a realizar em cada estado, sem ser necessário selecionar um objetivo.
+
+    @author: Bruno Pereira
     """
     def __init__(self, gama=0.85, delta_max=1.0):
         """

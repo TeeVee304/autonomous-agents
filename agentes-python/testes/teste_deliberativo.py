@@ -4,6 +4,8 @@ Teste do agente deliberativo no ambiente 4.
     python -m testes.teste_deliberativo
 
 As verificações são feitas com 'assert'. Se uma condição for falsa, a execução termina com AssertionError.
+
+@author: Bruno Pereira
 """
 from sae import Direccao, Elemento
 from sae.defamb import DEF_AMB

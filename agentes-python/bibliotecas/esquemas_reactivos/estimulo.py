@@ -5,6 +5,8 @@ class Estimulo(ABC):
     Interface que representa um estímulo detectado pelo agente.
     
     Um estímulo é uma informação derivada da percepção do ambiente e pode influenciar as respostas do agente.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def detetar(self, percepcao):

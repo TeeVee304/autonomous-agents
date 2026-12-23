@@ -7,6 +7,8 @@ class PassoSolucao:
     """
     Dataclass que descreve um passo de uma solução.
     Dataclasses são uma funcionalidade do Python que facilita a criação de classes que servem o propósito único de armazenar dados.
+
+    @author: Bruno Pereira
     """
     estado: Estado
     operador: Operador

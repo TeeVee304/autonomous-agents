@@ -6,6 +6,8 @@ class PDM():
 
     Determina a utilidade de cada estado (@see MecUtil) e a política correspondente, 
     que associa a cada estado a ação de maior utilidade.
+
+    @author: Bruno Pereira
     """
     def __init__(self, modelo, gama, delta_max):
         """

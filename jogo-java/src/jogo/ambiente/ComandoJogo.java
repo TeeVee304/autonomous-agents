@@ -4,6 +4,8 @@ import ambiente.Comando;
 
 /**
  * Comandos que o personagem pode executar no ambiente de jogo.
+ *
+ * @author Bruno Pereira
  */
 public enum ComandoJogo implements Comando {
     PROCURAR,

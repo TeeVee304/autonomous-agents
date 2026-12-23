@@ -4,6 +4,8 @@ class ModeloPlan(ABC):
     """
     Interface que representa o modelo de planeamento. 
     Define os métodos necessários para um planeador interagir com a representação do mundo.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def obter_estado(self):

@@ -5,6 +5,8 @@ from .operador_incremento import OperadorIncremento
 class ProblemaContagem(Problema):
     """
     Problema de contagem, que consiste em alcançar ou ultrapassar um valor final por aplicação sucessiva de incrementos.
+
+    @author: Bruno Pereira
     """
     def __init__(self, valor_inicial, valor_final, incrementos):
         """

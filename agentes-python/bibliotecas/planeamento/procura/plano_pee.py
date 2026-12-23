@@ -3,6 +3,8 @@ from ..plano import Plano
 class PlanoPEE(Plano):
     """
     Plano sequencial, constituído pelos passos de uma solução obtida por procura em espaço de estados.
+
+    @author: Bruno Pereira
     """
     def __init__(self, solucao):
         """

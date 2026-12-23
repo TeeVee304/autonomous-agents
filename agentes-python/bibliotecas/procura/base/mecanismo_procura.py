@@ -12,6 +12,8 @@ class MecanismoProcura(ABC):
     bem como o operador que originou a transição.
 
     A gestão da procura é realizada através de uma fronteira, que armazena e organiza os nós ainda inexplorados.
+
+    @author: Bruno Pereira
     """
     def __init__(self, fronteira):
         """

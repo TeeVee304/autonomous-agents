@@ -7,6 +7,8 @@ class AproximarAlvo(Prioridade):
     Comportamento composto responsável por aproximar o agente dos alvos visíveis no ambiente.
 
     Herda de 'Prioridade', por isso a prioridade entre as reações varia ao longo da execução do programa.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

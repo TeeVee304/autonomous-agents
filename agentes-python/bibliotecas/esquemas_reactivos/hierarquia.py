@@ -7,6 +7,8 @@ class Hierarquia(ComportComp):
 
     A prioridade é definida pela ordem dos comportamentos internos na lista recebida pelo construtor. 
     O primeiro a gerar uma ação suprime os restantes. O atributo 'prioridade' das ações não é considerado (@see Prioridade).
+
+    @author: Bruno Pereira
     """
     def seleccionar_accao(self, accoes): 
         """

@@ -3,6 +3,8 @@ from bibliotecas.modelo_problema.estado import Estado
 class EstadoContagem(Estado):
     """
     Estado do problema de contagem, definido por um número inteiro.
+
+    @author: Bruno Pereira
     """
     def __init__(self, valor):
         """

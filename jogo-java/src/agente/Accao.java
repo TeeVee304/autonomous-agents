@@ -4,6 +4,8 @@ import ambiente.Comando;
 
 /**
  * Classe que representa uma ação exercida pelo agente sobre o ambiente.
+ *
+ * @author Bruno Pereira
  */
 public class Accao {
 

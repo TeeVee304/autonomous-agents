@@ -5,6 +5,8 @@ import ambiente.Evento;
 
 /**
  * Classe que representa uma máquina de estados.
+ *
+ * @author Bruno Pereira
  */
 public class MaquinaEstados {
     private Estado estado;

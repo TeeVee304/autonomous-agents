@@ -7,6 +7,8 @@ class EvitarObst(Hierarquia):
     Comportamento composto cuja estrutura de prioridade é fixa, herdando, por isso, de 'Hierarquia'.
 
     Faz o agente rodar quando tem um obstáculo imediatamente à sua frente (@see RespostaEvitar).
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

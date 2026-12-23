@@ -5,6 +5,8 @@ import ambiente.Evento;
 /**
  * Classe que representa a parte sensorial do agente.
  * Captura um evento ocorrido no ambiente.
+ *
+ * @author Bruno Pereira
  */
 public class Percepcao {
     private Evento evento;

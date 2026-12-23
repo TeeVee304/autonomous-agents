@@ -9,6 +9,7 @@ class AproximarDir(Reaccao):
     O estímulo ('EstimuloAlvo') deteta um ALVO nessa direção e a resposta ('RespostaMover') move o agente no mesmo sentido.
 
     @param direccao: Direção (e.g., NORTE, SUL, ESTE, OESTE) na qual a perceção será avaliada e para onde será gerada a ação de movimento.
+    @author: Bruno Pereira
     """
     def __init__(self, direccao):
         super().__init__(EstimuloAlvo(direccao), RespostaMover(direccao))

@@ -8,6 +8,8 @@ class Comportamento(ABC):
     produzir um resultado específico.
 
     Pode ser simples (reação) ou composto por outros comportamentos.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def activar(self, percepcao):

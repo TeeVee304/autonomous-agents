@@ -4,6 +4,8 @@ from .avaliador import Avaliador
 class AvaliadorHeur(Avaliador, ABC):
     """
     Classe abstrata que define um algoritmo de avaliação com uma função heurística associada (@see ProcuraInformada, Heuristica).
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

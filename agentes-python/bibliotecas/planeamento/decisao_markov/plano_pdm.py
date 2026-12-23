@@ -3,6 +3,8 @@ from ..plano import Plano
 class PlanoPDM(Plano):
     """
     Plano definido por uma política, que associa uma ação a cada estado em vez de uma sequência de passos.
+
+    @author: Bruno Pereira
     """
     def __init__(self, utilidade, politica):
         """

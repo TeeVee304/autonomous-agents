@@ -11,6 +11,8 @@ class ProcuraGrafo(MecanismoProcura):
 
     O espaço de estados é modelado como um grafo, onde os vértices (nós) representam os estados e as 
     arestas representam as transições entre eles.
+
+    @author: Bruno Pereira
     """
     def _iniciar_memoria(self):
         """

@@ -12,6 +12,8 @@ class AgenteReactivo(Agente):
     Um agente reactivo é composto por conjuntos de reacções, as quais devem ser organizadas de forma modular em módulos 
     comportamentais designados comportamentos, de modo a reduzir a complexidade e a facilitar o desenvolvimento 
     e manutenção do agente.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

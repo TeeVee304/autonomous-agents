@@ -3,6 +3,8 @@ from abc import ABC, abstractmethod
 class Planeador(ABC):
     """
     Interface. Encapsula o processo de raciocínio que define o curso de ações a seguir por um agente.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def planear(self, modelo_plan, objectivos):

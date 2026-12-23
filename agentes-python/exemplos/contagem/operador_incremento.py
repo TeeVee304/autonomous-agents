@@ -4,6 +4,8 @@ from .estado_contagem import EstadoContagem
 class OperadorIncremento(Operador):
     """
     Operador que soma um incremento ao valor da contagem.
+
+    @author: Bruno Pereira
     """
     def __init__(self, incremento):
         """

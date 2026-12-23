@@ -13,6 +13,8 @@ class Avaliador(ABC):
 
     Os avaliadores são utilizados para gerir a fila de prioridade na procura Best-First (@see ProcuraMelhorPrim),
     onde a fronteira de exploração é ordenada pelos valores de 'f(n)' (@see FronteiraPrioridade).
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def prioridade(self, no):

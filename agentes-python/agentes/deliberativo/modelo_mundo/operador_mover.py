@@ -8,6 +8,8 @@ class OperadorMover(Operador):
     A classe OperadorMover representa um operador especializado para mover o agente no ambiente (@see Operador).
 
     Herda da classe abstrata Operador e implementa a lógica para aplicar o movimento e calcular o seu custo.
+
+    @author: Bruno Pereira
     """
     def __init__(self, modelo_mundo, direccao):
         """

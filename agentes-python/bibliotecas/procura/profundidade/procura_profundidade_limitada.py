@@ -9,6 +9,8 @@ class ProcuraProfLim(ProcuraProfundidade):
     Isso ajuda a evitar a exploração de caminhos infinitos em espaços de estados com ciclos e permite encontrar soluções dentro de
     uma determinada profundidade. Se uma solução não for encontrada dentro do limite, o algoritmo falha, 
     mesmo que uma solução exista a uma profundidade maior.
+
+    @author: Bruno Pereira
     """
     def __init__(self, prof_max):
         """

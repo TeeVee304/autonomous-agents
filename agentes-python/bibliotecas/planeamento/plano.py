@@ -3,6 +3,8 @@ from abc import ABC, abstractmethod
 class Plano(ABC):
     """
     Interface que representa o produto do processo de raciocínio. Define a sequência ou política de ações a seguir por um agente.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def obter_accao(self, estado):

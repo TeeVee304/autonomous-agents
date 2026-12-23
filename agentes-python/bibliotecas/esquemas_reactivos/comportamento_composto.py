@@ -8,6 +8,8 @@ class ComportComp(Comportamento):
 
     Requer um mecanismo de selecção de acção para determinar a acção a realizar em função das respostas dos vários comportamentos internos.
     Não herda explicitamente de ABC, uma vez que já o faz através de Comportamento.
+
+    @author: Bruno Pereira
     """
     def __init__(self, comportamentos):
         """

@@ -7,6 +7,8 @@ class EstimuloAlvo(Estimulo):
 
     A intensidade do estímulo depende da distância até um elemento alvo.
     Quanto maior a distância, menor a intensidade, seguindo uma função exponencial decrescente.
+
+    @author: Bruno Pereira
     """
     def __init__(self, direccao, gama = 0.9):
         """

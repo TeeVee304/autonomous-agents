@@ -7,6 +7,8 @@ class AgenteDelib(Agente):
     Agente deliberativo com planeamento por Procura em Espaço de Estados (PEE).
 
     Desloca-se até um alvo de cada vez, pelo percurso de menor custo obtido com a procura A* (@see PlaneadorPEE).
+
+    @author: Bruno Pereira
     """
     def __init__(self, mais_distante=False):
         """

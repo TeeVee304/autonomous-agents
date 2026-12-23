@@ -6,6 +6,8 @@ import random
 class Explorar(Comportamento):
     """
     Classe que representa o comportamento "Explorar", um movimento pseudoaleatório que não depende do ambiente.
+
+    @author: Bruno Pereira
     """
     def __init__(self, prob_rotacao):
         """

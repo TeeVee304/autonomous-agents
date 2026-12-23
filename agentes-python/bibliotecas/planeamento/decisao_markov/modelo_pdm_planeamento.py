@@ -7,6 +7,8 @@ class ModeloPDMPlan(ModeloPDM, ModeloPlan):
 
     As transições são determinísticas, porque cada operador conduz, no máximo, a um estado sucessor. 
     Os objetivos são estados terminais. Só as transições para um objetivo têm recompensa.
+
+    @author: Bruno Pereira
     """
     def __init__(self, modelo_plan, objectivos, rmax=1000.0):
         """

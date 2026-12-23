@@ -5,6 +5,8 @@ class EstimuloObst(Estimulo):
     Classe que representa um estímulo com direção associada.
 
     A intensidade do estímulo depende do contacto com um elemento obstáculo.
+
+    @author: Bruno Pereira
     """
     def __init__(self, direccao, intensidade = 1):
         """

@@ -10,6 +10,7 @@ class EvitarDir(Reaccao):
     90º, caso o obstáculo esteja à sua frente.
 
     @param direccao: Direção (e.g., NORTE, SUL, ESTE, OESTE) na qual a perceção será avaliada.
+    @author: Bruno Pereira
     """
     def __init__(self, direccao):
         super().__init__(EstimuloObst(direccao), RespostaEvitar(direccao))

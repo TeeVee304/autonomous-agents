@@ -5,6 +5,8 @@ class RespostaEvitar(Resposta):
     """
     Classe que representa uma resposta de evitação. Será utilizada, então, quando em resposta a um determinado estímulo, a ação mais
     indicada é o agente evitar algo.
+
+    @author: Bruno Pereira
     """
     def activar(self, percepcao, intensidade): # intensidade = float
         """

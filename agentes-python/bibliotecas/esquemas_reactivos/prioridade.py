@@ -4,6 +4,8 @@ class Prioridade(ComportComp):
     """
     Classe que representa o mecanismo de seleção de ação num comportamento composto por "Prioridade",
     em que as respostas são selecionadas com base numa prioridade associada, que pode variar ao longo da execução.
+
+    @author: Bruno Pereira
     """
     def seleccionar_accao(self, accoes):
         """

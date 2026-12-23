@@ -4,6 +4,8 @@ import ambiente.Evento;
 
 /**
  * Eventos que podem ocorrer no ambiente de jogo.
+ *
+ * @author Bruno Pereira
  */
 public enum EventoJogo implements Evento {
     SILENCIO,

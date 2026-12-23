@@ -8,6 +8,8 @@ import java.util.Map;
 
 /**
  * Classe que representa um estado constituinte de uma máquina de estados.
+ *
+ * @author Bruno Pereira
  */
 public class Estado {
     private String nome;

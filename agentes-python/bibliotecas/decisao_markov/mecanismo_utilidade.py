@@ -2,6 +2,8 @@ class MecUtil():
     """
     A classe MecUtil representa o mecanismo de cálculo de utilidade de estados
     para um Processo de Decisão de Markov (PDM).
+
+    @author: Bruno Pereira
     """
     def __init__(self, modelo, gama, delta_max):
         """

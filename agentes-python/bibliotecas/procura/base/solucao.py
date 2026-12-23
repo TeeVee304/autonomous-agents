@@ -6,6 +6,8 @@ class Solucao:
 
     A solução de um problema corresponde a uma sequência de estados e operadores, ou seja, um percurso no
     espaço de estados, que liga um estado inicial a um estado objectivo.
+
+    @author: Bruno Pereira
     """
     def __init__(self, no_final):
         """

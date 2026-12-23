@@ -3,6 +3,8 @@ package ambiente;
 /**
  * Interface que representa o ambiente a que o agente pertence.
  * O agente é capaz de percecionar e agir sobre o ambiente.
+ *
+ * @author Bruno Pereira
  */
 public interface Ambiente {
     /**

@@ -7,6 +7,8 @@ class HeurDist(Heuristica):
 
     É admissível, porque cada movimento percorre uma unidade de distância com custo 1 
     e a distância em linha reta nunca excede o custo real.
+
+    @author: Bruno Pereira
     """
     def __init__(self, estado_final):
         """

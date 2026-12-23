@@ -9,6 +9,8 @@ class ControloDelib():
     bem como o modelo do mundo, para determinar as ações do agente.
 
     O controlo deliberativo implementa o ciclo de tomada de decisão e ação do agente. 
+
+    @author: Bruno Pereira
     """
     def __init__(self, planeador):
         """

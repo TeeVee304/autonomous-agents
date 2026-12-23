@@ -14,6 +14,8 @@ class ProcuraMelhorPrim(ProcuraGrafo, ABC):
 
     Herda de ProcuraGrafo para lidar com espaços de estados que podem conter ciclos,
     mantendo o controlo de estados explorados para evitar redundância.
+
+    @author: Bruno Pereira
     """
     def __init__(self, avaliador):
         """

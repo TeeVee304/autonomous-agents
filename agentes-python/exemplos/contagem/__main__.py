@@ -8,6 +8,8 @@ Pretende-se contar de 0 até 9, ou mais, com os incrementos 1, 2 e -1. O custo d
 
 A procura em profundidade sem limite não está disponível neste exemplo, porque não termina. 
 O incremento -1 torna o espaço de estados infinito.
+
+@author: Bruno Pereira
 """
 import argparse
 

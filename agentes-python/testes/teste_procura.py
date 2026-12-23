@@ -21,6 +21,8 @@ class HeuristicaContagem(Heuristica):
     """
     Heurística que estima o custo pela diferença até ao valor final.
     É admissível, porque avançar uma unidade tem custo mínimo de 1.
+
+    @author: Bruno Pereira
     """
     def h(self, estado):
         """

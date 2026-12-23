@@ -9,6 +9,8 @@ import java.util.Scanner;
 
 /**
  * Representa um ambiente de jogo.
+ *
+ * @author Bruno Pereira
  */
 public class AmbienteJogo implements Ambiente {
     /**

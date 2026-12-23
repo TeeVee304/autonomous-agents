@@ -3,6 +3,8 @@ package agente;
 /**
  * Interface que representa o "cérebro" do agente.
  * Irá determinar o curso de ações tomado pelo agente com base no que perceciona.
+ *
+ * @author Bruno Pereira
  */
 public interface Controlo {
 

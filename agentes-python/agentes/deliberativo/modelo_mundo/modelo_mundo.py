@@ -13,6 +13,8 @@ class ModeloMundo(ModeloPlan):
 
     Este modelo é utilizado pelo mecanismo de deliberação (@see MecDelib) para gerar objetivos
     e pelo mecanismo de planeamento para gerar planos de ação.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

@@ -5,6 +5,8 @@ class Estado(ABC):
     Classe abstrata que descreve um estado. 
 
     Representa uma situação (configuração) na resolução de um problema. Identificação única.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def id_valor(self):

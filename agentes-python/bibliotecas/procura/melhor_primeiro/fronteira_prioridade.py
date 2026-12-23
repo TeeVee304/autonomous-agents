@@ -7,6 +7,8 @@ class FronteiraPrioridade(Fronteira):
 
     A prioridade de cada nó é calculada por um avaliador no momento da inserção (@see Avaliador).
     É removido primeiro o nó com menor valor de prioridade, ou seja, o mais promissor.
+
+    @author: Bruno Pereira
     """
     def __init__(self, avaliador):
         """

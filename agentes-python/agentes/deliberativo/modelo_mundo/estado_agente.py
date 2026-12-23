@@ -3,6 +3,8 @@ from bibliotecas.modelo_problema.estado import Estado
 class EstadoAgente(Estado):
     """ 
     A classe EstadoAgente representa o estado do agente no seu modelo interno do mundo, definido pela posição que ocupa.
+
+    @author: Bruno Pereira
     """
     def __init__(self, posicao):
         """

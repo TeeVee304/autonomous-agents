@@ -7,6 +7,8 @@ class AgenteDelibPDM(Agente):
     Agente deliberativo com planeamento por Processos de Decisão de Markov (PDM).
 
     Segue uma política que indica a melhor ação em cada estado, considerando todos os alvos (@see PlaneadorPDM).
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         """

@@ -5,6 +5,8 @@ class AvaliadorSof(AvaliadorHeur):
     Implementa um avaliador para procura sôfrega (@see ProcuraSof).
 
     Neste algoritmo, a prioridade de um nó é determinada unicamente pela sua estimativa heurística ('h(n)').
+
+    @author: Bruno Pereira
     """
     def prioridade(self, no):
         """

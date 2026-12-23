@@ -3,6 +3,8 @@ from bibliotecas.modelo_problema.problema import Problema
 class ProblemaPlan(Problema):
     """
     Problema de planeamento, que consiste em conduzir o agente do seu estado atual até um estado final.
+
+    @author: Bruno Pereira
     """
     def __init__(self, modelo_plan, estado_final):
         """

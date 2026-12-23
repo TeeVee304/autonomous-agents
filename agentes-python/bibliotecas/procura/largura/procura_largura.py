@@ -10,6 +10,8 @@ class ProcuraLargura(MecanismoProcura):
     
     Esta estratégia garante que, se existir uma solução a uma profundidade finita,
     a primeira solução encontrada será a solução mais curta em termos de número de passos.
+
+    @author: Bruno Pereira
     """
     def __init__(self):
         super().__init__(FronteiraFIFO())

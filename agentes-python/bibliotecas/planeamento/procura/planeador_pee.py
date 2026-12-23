@@ -10,6 +10,8 @@ class PlaneadorPEE(Planeador):
 
     Obtém o percurso de menor custo até um único objetivo, com a procura A* e a distância euclidiana como heurística 
     (@see ProcuraAA, HeurDist).
+
+    @author: Bruno Pereira
     """
     def __init__(self, mais_distante=False):
         """

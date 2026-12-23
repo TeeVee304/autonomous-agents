@@ -5,6 +5,8 @@ import jogo.ambiente.AmbienteJogo;
 
 /**
  * Classe que representa o agente autónomo no contexto específico do jogo.
+ *
+ * @author Bruno Pereira
  */
 public class Personagem extends Agente {
 

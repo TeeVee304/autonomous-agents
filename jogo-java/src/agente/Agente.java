@@ -5,6 +5,8 @@ import ambiente.Evento;
 
 /**
  * Classe que representa um agente autónomo que interage com o ambiente.
+ *
+ * @author Bruno Pereira
  */
 public abstract class Agente {
     private Ambiente ambiente;

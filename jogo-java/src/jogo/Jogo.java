@@ -10,6 +10,8 @@ import jogo.personagem.Personagem;
  * Os códigos dos eventos são s (silêncio), r (ruído), a (animal), f (fuga), o (fotografia) e t (terminar).
  * Um código desconhecido não provoca qualquer transição.
  * </p>
+ *
+ * @author Bruno Pereira
  */
 public class Jogo {
     /**

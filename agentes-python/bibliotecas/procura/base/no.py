@@ -10,6 +10,8 @@ class No:
     entre estados são definidas pelos operadores do problema.
     
     Um nó ABERTO foi gerado, mas não expandido. Um nó FECHADO, no entanto, foi já expandido.
+
+    @author: Bruno Pereira
     """
     nos_criados = 0     # Número total de nós gerados.
     nos_eliminados = 0  # Número total de nós removidos da memória.

@@ -8,6 +8,8 @@ class MecDelib():
     deve atingir para cumprir a sua finalidade.
 
     Os objetivos são gerados com base no modelo interno do mundo do agente (@see ModeloMundo). 
+
+    @author: Bruno Pereira
     """
     def __init__(self, modelo_mundo):
         """

@@ -5,6 +5,8 @@ Executa um agente no simulador SAE.
     python executar.py --agente pdm --ambiente 6
     python executar.py --agente pee --alvo distante
     python executar.py --agente reactivo --ambiente 1
+
+@author: Bruno Pereira
 """
 import argparse
 

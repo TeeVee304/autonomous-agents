@@ -8,6 +8,8 @@ import agente.Accao;
  * Uma transição é definida por um estado sucessor e, opcionalmente, uma ação a ser
  * executada quando a transição ocorre.
  * </p>
+ *
+ * @author Bruno Pereira
  */
 public class Transicao {
     private Estado estadoSucessor;

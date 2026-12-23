@@ -7,6 +7,8 @@ class ModeloPDM(ABC):
     Trata-se de um modelo matemático para a tomada de decisões sequenciais em ambientes onde os resultados são 
     parcialmente aleatórios e estão sob o controlo de um decisor, no caso, o agente. 
     É caracterizado por um conjunto de estados, ações possíveis, um modelo de transição e um modelo de recompensa
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def S():

@@ -12,6 +12,8 @@ import maquinaestados.MaquinaEstados;
 /**
  * Classe que representa o "cérebro" do personagem.
  * Irá determinar o curso de ações tomado pelo personagem com base no que perceciona.
+ *
+ * @author Bruno Pereira
  */
 public class ControloPersonagem implements Controlo {
     private MaquinaEstados maqEst;

@@ -8,6 +8,8 @@ class Problema(ABC):
     informação necessária para resolver o problema.
     
     É definido por um estado inicial, pelos operadores que transformam um estado noutro e pelo estado final pretendido (objetivo).
+
+    @author: Bruno Pereira
     """
     def __init__(self, estado_inicial, operadores):
         """

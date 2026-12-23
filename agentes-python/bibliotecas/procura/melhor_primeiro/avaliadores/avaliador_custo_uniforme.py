@@ -8,6 +8,8 @@ class AvaliadorCustoUnif(Avaliador):
 
     Nesta estratégia, pretende-se que os nós com menor custo de caminho sejam explorados primeiro, 
     o que garante encontrar a solução com o menor custo de caminho (@see ProcuraCustoUnif).
+
+    @author: Bruno Pereira
     """
     def prioridade(self, no):
         """

@@ -8,6 +8,8 @@ class FronteiraFIFO(Fronteira):
     resultando numa exploração em largura (Breadth-First Search). 
     
     Deste modo, são explorados primeiro os nós mais antigos.
+
+    @author: Bruno Pereira
     """
     def inserir(self, no):
         """

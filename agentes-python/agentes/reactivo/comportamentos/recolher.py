@@ -14,6 +14,8 @@ class Recolher(Hierarquia):
 
     A recolha de alvos é o objetivo principal, por isso AproximarAlvo tem a prioridade mais alta.
     Os comportamentos de exploração só são selecionados quando não há alvos visíveis nem obstáculos a evitar.
+
+    @author: Bruno Pereira
     """
     def __init__(self, prob_rotacao=0.7):
         """

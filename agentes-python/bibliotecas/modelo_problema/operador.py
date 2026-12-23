@@ -4,6 +4,8 @@ class Operador(ABC):
     """
     Interface que descreve um operador. 
     Operadores representam acções que produzem transformações (transições) de estado.
+
+    @author: Bruno Pereira
     """
     @abstractmethod
     def aplicar(self, estado):

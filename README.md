@@ -1,7 +1,7 @@
 # Autonomous Agents
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-9+-437291?logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-8+-437291?logo=openjdk&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-154f5b)
 
 Collecting targets in a 2D grid with obstacles, approached three ways: reactive behaviours, A\* planning, and a Markov decision process (MDP). A separate Java console game has a character driven by a finite-state machine.
@@ -60,15 +60,7 @@ With a single target, `pee` and `pdm` tie because both follow a shortest path. W
 
 ### Python agents
 
-Requires Python 3.11 or later with Tkinter. No other packages are needed.
-
-```sh
-cd src/python
-python executar.py
-python executar.py --agente pdm --ambiente 6
-python executar.py --agente pee --ambiente 1 --alvo distante
-python executar.py --agente reactivo --ambiente 1
-```
+Run `executar.py` from `src/python`. Requires Python 3.11 or later with Tkinter, and no other packages.
 
 | Option | Values | Default |
 | :-- | :-- | :-: |
@@ -82,25 +74,11 @@ Keys, with the main window focused:
 | :-: | :-: | :-: | :-: | :-: |
 | Pause | Single step | Maximum speed | Restart | Quit |
 
-Examples and tests do not open the simulator:
-
-```sh
-python -m exemplos.contagem
-python -m exemplos.ambiente_7x1
-python -m testes.teste_procura
-python -m testes.teste_deliberativo
-python -m testes.teste_pdm
-```
+The modules in `exemplos` and `testes` run without opening the simulator.
 
 ### Java game
 
-Requires JDK 9 or later.
-
-```sh
-cd src/java
-javac -encoding UTF-8 --release 8 -d out -sourcepath . jogo/Jogo.java
-java -cp out jogo.Jogo
-```
+The main class is `jogo.Jogo`, in `src/java`. Requires JDK 8 or later, with the sources read as UTF-8.
 
 Events:
 

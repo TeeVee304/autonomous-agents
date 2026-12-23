@@ -1,0 +1,1 @@
+"""Interfaces comuns aos planeadores."""

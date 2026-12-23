@@ -23,14 +23,14 @@ class PlaneadorPEE(Planeador):
     
     def planear(self, modelo_plan, objectivos):
         """
-        Gera um plano para alcançar o objetivo selecionado.
+        Gera um plano para o primeiro objetivo alcançável, pela ordem de preferência definida no construtor.
         @param modelo_plan: Modelo de planeamento (@see ModeloPlan).
         @param objectivos: Lista de objetivos, por ordem crescente de distância ao agente (@see MecDelib).
-        @return PlanoPEE: Plano gerado, ou None se o objetivo selecionado não for alcançável.
+        @return PlanoPEE: Plano gerado, ou None se nenhum objetivo for alcançável.
         """
-        estado_final = objectivos[-1] if self.__mais_distante else objectivos[0]
-        problema = ProblemaPlan(modelo_plan, estado_final)
-        heur_dist = HeurDist(estado_final)
-        solucao = self.__mec_pee.procurar(problema, heur_dist)
-        if solucao:
-            return PlanoPEE(solucao)
+        for estado_final in reversed(objectivos) if self.__mais_distante else objectivos:
+            problema = ProblemaPlan(modelo_plan, estado_final)
+            heur_dist = HeurDist(estado_final)
+            solucao = self.__mec_pee.procurar(problema, heur_dist)
+            if solucao:
+                return PlanoPEE(solucao)

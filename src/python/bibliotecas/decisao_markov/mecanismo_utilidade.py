@@ -42,10 +42,8 @@ class MecUtil():
 
     def util_accao(self, s, a, U):
         """
-        Calcula a utilidade de uma ação, somando 'T(s,a,s') * R(s,a,s') + gama * U(s')' para cada sucessor s'.
-
-        O termo 'gama * U(s')' não é ponderado por T(s,a,s'). O resultado só corresponde à equação de Bellman em modelos 
-        determinísticos (um único sucessor, com probabilidade 1), como os utilizados neste projeto.
+        Calcula a utilidade de uma ação pela equação de Bellman, somando 'T(s,a,s') * (R(s,a,s') + gama * U(s'))' 
+        para cada sucessor s'.
 
         @param s: Estado em que a ação é realizada.
         @param a: Ação a avaliar (operador).
@@ -57,5 +55,5 @@ class MecUtil():
         gama = self.__gama  
         suc = self.__modelo.suc     # Variáveis explicativas (todas acima)
 
-        return sum(T(s, a, sn) * R(s, a, sn) + gama * U[sn]
+        return sum(T(s, a, sn) * (R(s, a, sn) + gama * U[sn])
                    for sn in suc(s, a))

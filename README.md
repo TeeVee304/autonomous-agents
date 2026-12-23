@@ -89,6 +89,7 @@ python -m exemplos.contagem
 python -m exemplos.ambiente_7x1
 python -m testes.teste_procura
 python -m testes.teste_deliberativo
+python -m testes.teste_pdm
 ```
 
 ### Java game
@@ -155,12 +156,6 @@ flowchart TD
         modelo_problema
     end
 ```
-
-## Known limitations
-
-- The utility function of `pdm` does not weight the discounted term by the transition probability. It matches the Bellman equation only for deterministic models, such as the ones used here.
-- If the target selected by `pee` is unreachable, the agent stops, even if other targets are reachable.
-- Planning blocks the simulator window. With `pdm` in environments 6 and 7 this takes about $4$ seconds.
 
 ## Author
 

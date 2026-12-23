@@ -1,5 +1,5 @@
 """
-Teste do agente deliberativo no ambiente 4.
+Teste do agente deliberativo no ambiente 4 e num ambiente com um alvo inalcançável.
 
     python -m testes.teste_deliberativo
 
@@ -84,6 +84,27 @@ def teste_controlo_delib(planeador, percepcao):
     accao = controlo.processar(percepcao)
     assert accao.direccao == Direccao.SUL
 
+def teste_alvo_inalcancavel():
+    """
+    Verifica se o planeador passa ao alvo seguinte quando o preferido está cercado por obstáculos.
+    """
+    ambiente = Ambiente(["@.OOO.A",
+                         "..OAO..",
+                         "..OOO..",
+                         "......."])
+    transdutor = Transdutor()
+    transdutor.iniciar(ambiente)
+    modelo_mundo = ModeloMundo()
+    modelo_mundo.actualizar(transdutor.percepcionar())
+
+    objectivos = MecDelib(modelo_mundo).deliberar()
+    assert [objectivo.posicao for objectivo in objectivos] == [(3, 1), (6, 0)] # O mais próximo está cercado
+
+    plano = PlaneadorPEE().planear(modelo_mundo, objectivos)
+    assert plano.dimensao == 12 # Percurso até (6, 0), a contornar os obstáculos
+
+    assert PlaneadorPEE().planear(modelo_mundo, objectivos[:1]) is None # Nenhum alvo alcançável
+
 if __name__ == "__main__":
     num_amb = 4
     ambiente = Ambiente(DEF_AMB[num_amb])
@@ -102,5 +123,8 @@ if __name__ == "__main__":
 
     # Teste do controlo deliberativo
     teste_controlo_delib(planeador, percepcao)
+
+    # Teste com um alvo inalcançável
+    teste_alvo_inalcancavel()
 
     print("\nTeste concluído com sucesso.\n")

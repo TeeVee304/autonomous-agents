@@ -8,7 +8,7 @@ Collecting targets in a 2D grid with obstacles, approached three ways: reactive 
 
 The search, planning and MDP libraries are written from scratch in Python and do not depend on the agents or the simulator.
 
-> Academic project - Artificial Intelligence for Autonomous Systems (*Inteligência Artificial para Sistemas Autónomos*), BSc in Computer Science and Multimedia Engineering (LEIM), ISEL.
+> Academic project - Artificial Intelligence for Autonomous Systems (*Inteligência Artificial para Sistemas Autónomos*), BSc in Informatics and Multimedia Engineering (LEIM), ISEL.
 
 | Environment 4 | `pee`: plan to the nearest target | `pdm`: utility and policy |
 | :-: | :-: | :-: |
